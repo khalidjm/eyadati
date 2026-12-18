@@ -38,3 +38,7 @@ staff may read back their own log rows.
 ## Not done
 Never run against a real Supabase project yet (only the dev server). Automatic WhatsApp sending (today: wa.me links),
 QR code on printouts, English UI. A role change wipes unsent edits on that device.
+
+## Deploy
+Live at https://khalidjm.github.io/eyadati/ (public repo khalidjm/eyadati, Pages serves the `gh-pages` branch).
+`git push` sends `main` to both `main` and `gh-pages` (set in .git/config). Bump `V` in sw.js before each push.
